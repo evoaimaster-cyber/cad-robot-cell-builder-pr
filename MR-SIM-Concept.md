@@ -34,6 +34,13 @@
 
 ワークCAD、固定条件、作業内容がそろった案件では、設備レイアウト、治具・協働ロボットの構成、主な確認事項をまとめた初回案を、1営業日で提示することを目指します。
 
+## 公開資料
+
+- [スライド説明（PDF）](https://bizai-evo.com/pdf/MR-SIM_Concept_Sl.pdf)
+- [詳細説明（PDF）](https://bizai-evo.com/pdf/MR-SIM_Concept.pdf)
+- [紹介動画（MP4）](https://bizai-evo.com/Movi/MR-SIM_Concept_Movi.mp4)
+- [note記事](https://note.com/rob_ai_master/n/n843962f8c479)
+
 ## ご相談
 
 検討したい工程、ワーク図面やポンチ絵、現在のレイアウトが分かる資料をお知らせください。治具・設備の構想設計と省人化の検討を案件単位で承ります。 [BizAI-Evo ポートフォリオ](https://bizai-evo.com/portfolio/)
